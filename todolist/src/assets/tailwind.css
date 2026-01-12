@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* =========================
+   Base
+   ========================= */
+@layer base {
+  body {
+    @apply bg-gray-100 text-gray-800 antialiased;
+  }
+}
+
+/* =========================
+   Todo Card
+   ========================= */
+@layer components {
+  .todo-card {
+    @apply bg-white rounded-xl shadow-lg p-6 max-w-4xl mx-auto;
+  }
+
+  /* Input row */
+  .todo-card .d-flex {
+    @apply gap-2;
+  }
+
+  .todo-card input {
+    @apply flex-1 border border-gray-300 rounded-l-md px-4 py-2
+           focus:outline-none focus:ring-2 focus:ring-yellow-400
+           transition;
+  }
+
+  .todo-card button {
+    @apply px-6 font-semibold tracking-wide
+           hover:shadow-md active:scale-95
+           transition duration-200;
+  }
+
+  /* Table overrides */
+  .todo-card table {
+    @apply w-full rounded-lg overflow-hidden;
+  }
+
+  .todo-card thead {
+    @apply bg-gray-200;
+  }
+
+  .todo-card th {
+    @apply text-gray-700 uppercase text-sm tracking-wide;
+  }
+
+  .todo-card tbody tr {
+    @apply transition hover:bg-gray-50;
+  }
+
+  /* Status text */
+  .todo-card .pointer {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-semibold
+           cursor-pointer transition;
+  }
+
+  /* Status colors */
+  .todo-card .pointer {
+    @apply bg-yellow-100 text-yellow-700;
+  }
+
+  /* Edit / Delete icons */
+  .todo-card .fa-pen {
+    @apply text-blue-500 cursor-pointer
+           hover:text-blue-700 hover:scale-110
+           transition;
+  }
+
+  .todo-card .fa-trash {
+    @apply text-red-500 cursor-pointer
+           hover:text-red-700 hover:scale-110
+           transition;
+  }
+}
+
+/* =========================
+   Animations
+   ========================= */
+@layer utilities {
+  .fade-row {
+    animation: fadeRow 0.25s ease-in-out;
+  }
+
+  @keyframes fadeRow {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
