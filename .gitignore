@@ -1,0 +1,26 @@
+# Node / Vue
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+
+# Python / Flask
+__pycache__/
+*.pyc
+instance/
+venv/
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+.vscode/
+.idea/
